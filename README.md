@@ -1,4 +1,4 @@
-# VIctory
+# VIctory AMD
 
 A compatibility layer that runs Xbox Series (GDK) titles on Windows through D3D12.
 This fork adds an optional PC FidelityFX Super Resolution 4 upscaling route, a frame-rate
