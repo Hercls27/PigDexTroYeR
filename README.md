@@ -10,7 +10,7 @@ limiter, and instrumentation for texture streaming and GPU timing.
 
 ### Requirements
 
-- Windows 10/11 x64, a D3D12 GPU with shader model 6.6, 8 GB+ of VRAM recommended
+- Windows 10/11 x64, a D3D12 GPU with shader model 6.6, 12 GB+ of VRAM, 32GB+ RAM recommended
 - Rust stable (see `rust-toolchain.toml`) and the MSVC build tools
 - A legally obtained dump of a supported title (its Xbox Series build folder)
 
@@ -114,7 +114,7 @@ GPL-3.0, see `LICENSE`.
 
 ### Requisitos
 
-- Windows 10/11 x64, GPU com D3D12 e shader model 6.6; 8 GB+ de VRAM recomendados
+- Windows 10/11 x64, GPU com D3D12 e shader model 6.6; 12 GB+ de VRAM, 32GB+ RAM recomendados
 - Rust stable (ver `rust-toolchain.toml`) e as ferramentas de build da MSVC
 - Um dump obtido legalmente de um título suportado (a pasta de build do Xbox Series dele)
 
